@@ -10,7 +10,7 @@
 
 | 包名 | 说明 |
 | --- | --- |
-| `songloft` | 完整版，内置 Web UI（构建时会下载 [songloft-org/songloft-player](https://github.com/songloft-org/songloft-player) 发布的 Web 资源并裁剪打包） |
+| `songloft` | 完整版，内置 Web UI（构建时会下载 [songloft-org/songloft-player-flutter](https://github.com/songloft-org/songloft-player-flutter) 发布的 Web 资源并裁剪打包） |
 | `songloft-lite` | 精简版，不含 Web UI，体积更小 |
 
 源码从 [songloft-org/songloft](https://github.com/songloft-org/songloft) 指定版本拉取构建，构建过程无需手动下载二进制文件。`luci-app-songloft` 可单独安装，程序可由用户自行部署；若使用本项目的 `songloft` 或 `songloft-lite` 软件包，启动脚本会读取 LuCI 保存的配置。

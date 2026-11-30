@@ -9,7 +9,7 @@ import subprocess
 
 API = "https://api.github.com/repos/"
 SERVER = "songloft-org/songloft"
-PLAYER = "songloft-org/songloft-player"
+PLAYER = "songloft-org/songloft-player-flutter"
 
 
 def download(url, destination, api=False):

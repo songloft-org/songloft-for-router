@@ -4,7 +4,7 @@
 
 > **梅林版插件包内不含 SongLoft 服务端二进制文件**（`bin/` 目录为空），需要自行前往 [songloft-org/songloft Releases](https://github.com/songloft-org/songloft/releases) 下载对应路由器 CPU 架构（如 `arm`、`arm64`、`mips` 等）的最新版本二进制文件。发布包中会同时提供 **完整版（含内置 Web UI）** 与 **lite 版（不含 Web UI，体积更小）**，可根据自己的需求自由选用其一。下载后将二进制文件重命名为 `songloft` 并上传到路由器，再通过管理页面的"二进制路径"配置项指向该文件即可（详见下方[配置说明](#配置说明)）。
 >
-> 若使用 OpenWrt / Entware 版本，则无需手动下载二进制文件，安装时会自动从 [songloft-org/songloft](https://github.com/songloft-org/songloft) 及 [songloft-org/songloft-player](https://github.com/songloft-org/songloft-player) 拉取对应版本源码与前端资源进行构建，详见根目录 [`entware/songloft/Makefile`](../../entware/songloft/Makefile) 与 [`openwrt/songloft/Makefile`](../../openwrt/songloft/Makefile) 的构建流程。
+> 若使用 OpenWrt / Entware 版本，则无需手动下载二进制文件，安装时会自动从 [songloft-org/songloft](https://github.com/songloft-org/songloft) 及 [songloft-org/songloft-player-flutter](https://github.com/songloft-org/songloft-player-flutter) 拉取对应版本源码与前端资源进行构建，详见根目录 [`entware/songloft/Makefile`](../../entware/songloft/Makefile) 与 [`openwrt/songloft/Makefile`](../../openwrt/songloft/Makefile) 的构建流程。
 
 ## 目录结构
 

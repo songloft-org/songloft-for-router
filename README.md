@@ -76,7 +76,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 test/prepare-web.test.py
 lite 版本需要单独部署 Web 客户端（前端），可选方案：
 
 - **Flutter 客户端**（iOS / Android / macOS / Windows / Linux）：直接连接 SongLoft 服务，无需在路由器上部署前端，推荐大多数用户使用。
-- **网页版客户端**：如需在浏览器中访问，可将 [songloft-player](https://github.com/songloft-org/songloft-player) 前端静态文件部署到路由器上，搭配轻量级静态文件服务器 [darkhttpd](https://github.com/emikulic/darkhttpd) 提供服务。`darkhttpd` 是一个开箱即用的静态文件 HTTP 服务器，单一二进制、无需安装配置；采用事件循环单线程模型，内存占用仅几十 KB；利用 `sendfile()` 零拷贝加速文件传输，支持断点续传（Range 请求）和 Keep-Alive，非常适合在路由器等嵌入式设备上托管前端静态文件。
+- **网页版客户端**：如需在浏览器中访问，可将 [songloft-player-flutter](https://github.com/songloft-org/songloft-player-flutter) 前端静态文件部署到路由器上，搭配轻量级静态文件服务器 [darkhttpd](https://github.com/emikulic/darkhttpd) 提供服务。`darkhttpd` 是一个开箱即用的静态文件 HTTP 服务器，单一二进制、无需安装配置；采用事件循环单线程模型，内存占用仅几十 KB；利用 `sendfile()` 零拷贝加速文件传输，支持断点续传（Range 请求）和 Keep-Alive，非常适合在路由器等嵌入式设备上托管前端静态文件。
 
 ## 关于 SongLoft
 

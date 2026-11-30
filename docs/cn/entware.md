@@ -8,10 +8,10 @@ Entware 打包提供两个变体（`entware/songloft/Makefile`），二选一安
 
 | 包名 | 说明 |
 | --- | --- |
-| `songloft` | 完整版，内置 Web UI（基于 Flutter Web 构建的 `songloft-player`） |
+| `songloft` | 完整版，内置 Web UI（基于 Flutter Web 构建的 `songloft-player-flutter`） |
 | `songloft-lite` | 精简版，不含 Web UI，体积更小，适合仅通过 API / 客户端使用的场景 |
 
-两个包的源码均从 [songloft-org/songloft](https://github.com/songloft-org/songloft) 拉取指定版本构建，完整版还会额外下载 [songloft-org/songloft-player](https://github.com/songloft-org/songloft-player) 发布的 Web UI 资源一并打包，构建过程无需手动下载二进制文件。
+两个包的源码均从 [songloft-org/songloft](https://github.com/songloft-org/songloft) 拉取指定版本构建，完整版还会额外下载 [songloft-org/songloft-player-flutter](https://github.com/songloft-org/songloft-player-flutter) 发布的 Web UI 资源一并打包，构建过程无需手动下载二进制文件。
 
 ## 安装方式
 
