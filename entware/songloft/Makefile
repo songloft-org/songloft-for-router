@@ -5,18 +5,18 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=songloft
-PKG_VERSION:=2.13.15
+PKG_VERSION:=2.13.16
 PKG_RELEASE:=1
 
 PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION).tar.gz
 PKG_SOURCE_URL:=https://codeload.github.com/songloft-org/songloft/tar.gz/v$(PKG_VERSION)?
-PKG_HASH:=eadab6ee0ad5fb86acc085d26652baffa409bdf721e326fb44e0c2ae9b31d8bc
+PKG_HASH:=573d75d7acfd6c91ea3ba08d4f39df4a8653668fdfd8f8d448a53bc2704d7b19
 
 # GitHub 源码压缩包不包含子模块；单独下载上游锁定的 pkg/tag 提交。
-SONGLOFT_TAG_VERSION:=bf09aa84183a4d70aa212ffb3f37dd280f15bd7d
+SONGLOFT_TAG_VERSION:=4da96a01c74fb50f6f22cd9f9be4cbe0cb68ff0c
 SONGLOFT_TAG_SOURCE:=songloft-tag-$(SONGLOFT_TAG_VERSION).tar.gz
 SONGLOFT_TAG_URL:=https://codeload.github.com/hanxi/tag/tar.gz/$(SONGLOFT_TAG_VERSION)?
-SONGLOFT_TAG_HASH:=b7badb3ed8d2355b247aacef101e014fab83c44b229aa822dde6db7e0df02173
+SONGLOFT_TAG_HASH:=4c979b32364b4347bcf8ce078eb0241f5dd202793d22cd02f848772908f56b5c
 
 PKG_LICENSE:=Apache-2.0
 PKG_LICENSE_FILES:=LICENSE
