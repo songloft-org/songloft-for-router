@@ -5,12 +5,12 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=songloft
-PKG_VERSION:=2.13.16
+PKG_VERSION:=2.13.17
 PKG_RELEASE:=1
 
 PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION).tar.gz
 PKG_SOURCE_URL:=https://codeload.github.com/songloft-org/songloft/tar.gz/v$(PKG_VERSION)?
-PKG_HASH:=573d75d7acfd6c91ea3ba08d4f39df4a8653668fdfd8f8d448a53bc2704d7b19
+PKG_HASH:=87c12b1753c400c6cd0d5d42d4f19f916810526d33818f96f16c64370ca0bbc3
 
 # GitHub 源码压缩包不包含子模块；单独下载上游锁定的 pkg/tag 提交。
 SONGLOFT_TAG_VERSION:=4da96a01c74fb50f6f22cd9f9be4cbe0cb68ff0c
